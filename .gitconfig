@@ -1,3 +1,5 @@
 [user]
 	name = acanimal
 	email = asantiagop@gmail.com
+[init]
+	defaultBranch = main

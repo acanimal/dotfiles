@@ -27,6 +27,12 @@ map.set({ "n", "t" }, "<C-/>", "<cmd>lua ToggleTerminal()<CR>", { desc = "Toggle
 -- Open Explorer as a fixed lateral bar in the folder we started neovim
 map.set("n", "<leader>fe", "<cmd>Lexplore<CR>", { desc = "Project View (Current File)" })
 
+-- Delete a character with 'x' without polluting the unnamed register
+map.set("n", "x", '"_x')
+
+-- Paste over a visual selection without overwriting what you previously yanked
+map.set("x", "p", '"_dP')
+
 --
 -- Helper functions
 --

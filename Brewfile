@@ -1,31 +1,37 @@
-# Taps
-tap "anomalyco/tap", trusted: true
-tap "d12frosted/emacs-plus", trusted: true
+# Trust taps
+tap "docker/tap"
+tap "d12frosted/emacs-plus"
 
 # CLI utils
 brew "fd"
 brew "fnm"
 brew "fzf"
 brew "git"
+brew "herdr"
+brew "jq"
 brew "lazygit"
 brew "mole"
 brew "neovim"
+brew "opencode"
 brew "pnpm"
 brew "ripgrep"
 brew "rustup"
-brew "anomalyco/tap/opencode"
 brew "starship"
 brew "yazi"
 
 # Apps
-cask "appcleaner"
 cask "calibre"
 cask "claude-code"
+cask "dbx"
 cask "docker-desktop"
+cask "docker/tap/sbx"
 cask "emacs-plus-app"
 cask "ghostty"
 cask "google-chrome"
+cask "ladybird"
+cask "openscreen"
 cask "postico"
+cask "rex-app"
 cask "slack"
 cask "spotify"
 cask "visual-studio-code"
@@ -33,6 +39,15 @@ cask "wezterm"
 cask "whatsapp"
 
 # Fonts
+cask "font-0xproto-nerd-font"
 cask "font-cascadia-code"
+cask "font-departure-mono-nerd-font"
+cask "font-fira-code-nerd-font"
+cask "font-fira-mono-nerd-font"
 cask "font-hack-nerd-font"
 cask "font-iosevka-nerd-font"
+cask "font-iosevka-term-nerd-font"
+cask "font-meslo-lg-nerd-font"
+cask "font-roboto-mono-nerd-font"
+cask "font-shure-tech-mono-nerd-font"
+cask "font-terminess-ttf-nerd-font"
