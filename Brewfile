@@ -5,6 +5,7 @@ tap "d12frosted/emacs-plus"
 # CLI utils
 brew "fd"
 brew "fnm"
+brew "eza"
 brew "fzf"
 brew "git"
 brew "herdr"
