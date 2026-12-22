@@ -59,6 +59,8 @@ eval "$(fnm env --use-on-cd --shell zsh)"
 export NVIM_APPNAME='customvim'
 export EDITOR='nvim'
 
+bindkey -e # Default emacs mode. zsh applies automatically vim mode when EDITOR includes "vim" text
+
 ########################################
 # Prompt
 ########################################
@@ -67,9 +69,10 @@ eval "$(starship init zsh)"
 ########################################
 # Aliases
 ########################################
-alias ls='ls -G' l='ls -lah' ll='ls -lh' la='ls -lAh'
-alias ..='cd ..' ...='cd ../..' ....='cd ../../..'
-alias -- -='cd -'
+alias ls='eza --icons'
+alias l='eza -lah --icons'
+alias ll='eza -lh --icons'
+alias la='eza -lAh --icons'
 
 # Neovim with the LazyVim config
 alias lvim="NVIM_APPNAME='lazyvim' nvim"
